@@ -1,0 +1,14 @@
+Data file: raw_results_20261211T053947Z.csv
+Hypothesis: 512 MB cuts p95 warm scan duration by >= 30% vs 128 MB.
+
+Pooled p95: 128 MB = 510.9 ms, 512 MB = 407.9 ms  ->  reduction 20.2% (95% bootstrap CI -1.2% to 36.1%)
+Pooled p50: 128 MB = 353.3 ms, 512 MB = 305.8 ms  ->  reduction 13.4%
+Per-run p95 reduction: run 1: 15.7%, run 2: 22.9%, run 3: 18.1%
+
+VERDICT: REFUTED
+
+Cost per 1 million warm scans (median billed duration, compute + request fee):
+  128 MB: $0.94    512 MB: $2.75
+Cold start (init + scan), ms: 128 MB run 1: 2229; 128 MB run 2: 1775; 128 MB run 3: 1889; 512 MB run 1: 1187; 512 MB run 2: 1166; 512 MB run 3: 1095
+Idle-resource counts returned across all scans: ['2']
+Warm samples per arm: 128 MB n=90, 512 MB n=90
